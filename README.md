@@ -1,6 +1,6 @@
 ## `(turtles = () => "🐢" && turtles())()`
 
-Hi, I'm Morgan Foster. You might remember me as Morgan Phillips, or `mrrrgn`.
+Hi, I'm Morgan Foster. Before 2018 I my name was Morgan Phillips, or `mrrrgn` here and elsewhere.
 
 I worked on [web browsers](https://github.com/mozilla/gecko-dev/commits?author=usize) and [compilers](https://github.com/bytecodealliance/wasmtime/commits?author=usize) many years ago.
 
